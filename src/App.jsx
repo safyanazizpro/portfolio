@@ -6,6 +6,7 @@ import Hero from './components/Hero';
 import About from './components/About';
 import Projects from './components/Projects';
 import Skills from './components/Skills';
+import Contact from './components/Contact';
 
 // Optional: Custom cursor component
 function Cursor() {
@@ -20,7 +21,7 @@ function Cursor() {
 
   return (
     <div
-      className="custom-cursor fixed top-0 left-0 w-8 h-8 rounded-full border border-cyan-500/50 pointer-events-none z-[100] -translate-x-1/2 -translate-y-1/2 transition-transform duration-75 hidden md:block mix-blend-difference"
+      className="custom-cursor fixed top-0 left-0 w-8 h-8 rounded-full border border-cyan-500/50 pointer-events-none z-100 -translate-x-1/2 -translate-y-1/2 transition-transform duration-75 hidden md:block mix-blend-difference"
     />
   )
 }
@@ -45,13 +46,14 @@ export default function App() {
   }, []);
 
   return (
-    <main className="bg-[#0A0A0A] min-h-screen text-white w-full overflow-x-hidden selection:bg-cyan-500/30 relative">
+    <main className="bg-charcoal min-h-screen text-white w-full overflow-x-hidden selection:bg-cyan-500/30 relative">
       <Cursor />
       <Navbar />
       <Hero />
       <About />
       <Projects />
       <Skills />
+      <Contact />
 
       <footer className="py-24 text-center text-gray-500 text-sm relative z-10 bg-[#050505]">
         <p>© {new Date().getFullYear()} Dev Portfolio. Crafted with precision.</p>

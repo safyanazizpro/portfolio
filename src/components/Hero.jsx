@@ -55,24 +55,24 @@ export default function Hero() {
             <div className="absolute top-[-20%] left-[-10%] w-[50%] h-[50%] bg-purple-900/20 rounded-full blur-[120px]" />
             <div className="absolute bottom-[-20%] right-[-10%] w-[50%] h-[50%] bg-cyan-900/20 rounded-full blur-[120px]" />
 
-            <div className="container mx-auto px-6 z-20 flex flex-col md:flex-row items-center justify-between gap-12">
+            <div className="container mx-auto px-4 md:px-6 z-20 flex flex-col md:flex-row items-center justify-between gap-12">
                 <div className="md:w-1/2 text-left space-y-8 z-30 pointer-events-auto">
                     <motion.div
                         initial={{ opacity: 0, y: 30 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.8, ease: "easeOut" }}
                     >
-                        <h2 className="text-cyan-400 font-mono text-sm tracking-wider mb-4 border border-cyan-500/30 w-fit px-3 py-1 rounded-full uppercase">
+                        <h2 className="text-cyan-400 font-mono text-xs md:text-sm tracking-wider mb-4 border border-cyan-500/30 w-fit px-3 py-1 rounded-full uppercase">
                             Frontend Developer
                         </h2>
-                        <h1 className="text-6xl md:text-8xl font-black bg-clip-text text-transparent bg-gradient-to-br from-white via-gray-200 to-gray-600 leading-[1.1] pb-4">
+                        <h1 className="text-4xl sm:text-5xl md:text-8xl font-black bg-clip-text text-transparent bg-gradient-to-br from-white via-gray-200 to-gray-600 leading-[1.1] pb-4">
                             Crafting <br />
                             <span className="italic font-serif text-gray-500">Digital</span> Art
                         </h1>
                     </motion.div>
 
                     <motion.p
-                        className="text-gray-400 text-lg md:text-xl max-w-lg leading-relaxed"
+                        className="text-gray-400 text-base md:text-xl max-w-lg leading-relaxed"
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.8, delay: 0.2 }}
@@ -95,7 +95,7 @@ export default function Hero() {
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 1, delay: 0.2 }}
                 >
-                    <div className="relative w-[300px] h-[400px] md:w-[356px] md:h-[496px] group">
+                    <div className="relative w-full max-w-[300px] aspect-[3/4] md:w-[356px] md:h-[496px] group">
                         {/* Animated Glow Border */}
                         <div className="absolute -inset-0.5 bg-gradient-to-br from-cyan-400 via-purple-500 to-cyan-400 rounded-[2.5rem] blur opacity-50 group-hover:opacity-80 transition duration-1000 animate-pulse" />
 

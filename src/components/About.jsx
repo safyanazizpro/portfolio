@@ -36,7 +36,7 @@ function TimeCard() {
 }
 
 function TechStackCard() {
-    const techs = ["React", "Next.js", "TypeScript", "Tailwind", "Node.js", "Three.js", "GraphQL","cpp","app testing","python","web flow"];
+    const techs = ["React", "Next.js", "TypeScript", "Tailwind", "Node.js", "Three.js", "GraphQL", "cpp", "app testing", "python", "web flow"];
     return (
         <motion.div
             whileHover={{ scale: 1.02 }}
@@ -128,7 +128,7 @@ function BioCard() {
                 <a href="https://www.linkedin.com/in/safyan-aziz-5a29813a6?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" rel="noopener noreferrer" className="p-3 bg-white/5 rounded-xl hover:bg-white/10 border border-white/10 hover:border-white/20 transition-all">
                     <Linkedin className="w-5 h-5 text-gray-300" />
                 </a>
-                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=safyanaziz34@gmail.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-3 bg-white text-black rounded-xl font-bold hover:bg-gray-200 transition-colors">
+                <a href="#contact" className="flex items-center gap-2 px-4 py-3 bg-white text-black rounded-xl font-bold hover:bg-gray-200 transition-colors">
                     <Mail className="w-4 h-4" /> Contact Me
                 </a>
             </div>
@@ -153,7 +153,7 @@ function StatCard({ label, value, icon: Icon, color }) {
 
 export default function About() {
     return (
-        <section id="about" className="py-24 px-6 md:px-12 max-w-7xl mx-auto relative cursor-default">
+        <section id="about" className="py-12 md:py-24 px-4 md:px-12 max-w-7xl mx-auto relative cursor-default">
             <motion.div
                 initial={{ opacity: 0, y: 50 }}
                 whileInView={{ opacity: 1, y: 0 }}

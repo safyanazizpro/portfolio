@@ -2,7 +2,14 @@ import React, { useMemo } from 'react';
 import { Canvas } from '@react-three/fiber';
 import { Float, Text, Environment, OrbitControls, Sphere, MeshDistortMaterial } from '@react-three/drei';
 
+// ---------------- ADD NEW SKILLS BELOW THIS LINE ----------------
 const skills = [
+    { name: 'Frontend', color: '#38bdf8' },
+    { name: 'UI/UX', color: '#f472b6' },
+    { name: 'Webflow', color: '#4353ff' },
+    { name: 'Firebase', color: '#ffca28' },
+    { name: 'Data Sci', color: '#4caf50' },
+    { name: 'Python', color: '#3776ab' },
     { name: 'React', color: '#61dafb' },
     { name: 'Next.js', color: '#ffffff' },
     { name: 'Tailwind', color: '#38bdf8' },
@@ -15,9 +22,11 @@ const skills = [
     { name: 'Vite', color: '#646cff' },
     { name: 'WebGL', color: '#e63946' },
     { name: 'Blender', color: '#ea7d27' },
+    { name: 'Git', color: '#f05032' },
+    { name: 'Web3', color: '#f7931a' },
 ];
 
-function SkillBall({ text, color, position }) {
+function SkillBall({ name, color, position }) {
     return (
         <Float speed={1.5} rotationIntensity={1} floatIntensity={1.5} floatingRange={[-0.5, 0.5]}>
             <group position={position}>
@@ -26,10 +35,8 @@ function SkillBall({ text, color, position }) {
                         color={color}
                         speed={2}
                         distort={0.3}
-                        roughness={0.2}
-                        metalness={0.8}
-                        opacity={0.8}
-                        transparent
+                        roughness={0.5}
+                        metalness={0.2}
                     />
                 </Sphere>
                 <Text
@@ -41,7 +48,7 @@ function SkillBall({ text, color, position }) {
                     outlineWidth={0.02}
                     outlineColor="black"
                 >
-                    {text}
+                    {name}
                 </Text>
             </group>
         </Float>
@@ -76,7 +83,7 @@ export default function Skills() {
             </div>
 
             <div className="absolute top-12 left-1/2 -translate-x-1/2 z-10 text-center">
-                <h2 className="text-4xl md:text-6xl font-black text-white tracking-widest uppercase opacity-20 hover:opacity-100 transition-opacity duration-500">
+                <h2 className="text-3xl md:text-6xl font-black text-white tracking-widest uppercase opacity-60 md:opacity-20 hover:opacity-100 transition-opacity duration-500">
                     Capabilities
                 </h2>
             </div>

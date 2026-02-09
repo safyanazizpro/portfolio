@@ -11,11 +11,11 @@ const projects = [
         description: "A minimal, high-performance fashion store built with Next.js and Shopify styling."
     },
     {
-       id: 2,
-       title: "andriod app testing",
-       category: "external testing",
-       image: "/image/project2.png",
-       description: "we ensure the google play console policy of 14 testers." 
+        id: 2,
+        title: "andriod app testing",
+        category: "external testing",
+        image: "/image/project2.png",
+        description: "we ensure the google play console policy of 14 testers."
     },
     {
         id: 3,
@@ -68,15 +68,15 @@ function ProjectCard({ project }) {
 
 export default function Projects() {
     return (
-        <section id="projects" className="bg-[#0A0A0A] py-24 relative z-10">
-            <div className="container mx-auto px-6">
+        <section id="projects" className="bg-[#0A0A0A] py-12 md:py-24 relative z-10">
+            <div className="container mx-auto px-4 md:px-6">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     className="mb-16"
                 >
-                    <h2 className="text-5xl md:text-7xl font-black text-white mb-4 tracking-tighter">SELECTED <span className="text-cyan-500">WORKS</span></h2>
+                    <h2 className="text-4xl sm:text-5xl md:text-7xl font-black text-white mb-4 tracking-tighter">SELECTED <span className="text-cyan-500">WORKS</span></h2>
                     <p className="text-gray-400 max-w-lg text-lg">A curated selection of projects that demonstrate my passion for building high-quality web experiences.</p>
                 </motion.div>
 
